@@ -34,7 +34,7 @@ This schedule is subject to change as appropriate.
 | 18  | GR#1                                  |   GR#1           |   GR#1|
 | 19  | CPX Stage1                              |   [Stage1 Assignment](finalproject/finalprojectstage1.md), due taps L21                   |                   |
 | 20  | CPX Stage1                              |                    |      |
-| 21  | VLIW & Superscalar, SIMD?   | <ul><li> [Stage1 Assignment](finalproject/finalprojectstage1.md), due taps L21 </li><li> read 4.3  (U) </li><li> [MultiscalarProcessors](handouts/MultiscalarProcessors.pdf)  (S)  </li><li> lesson slides are on course TEAMs site </li></ul> |  |
+| 21  | VLIW & Superscalar, SIMD?   | <ul><li>read 4.3  (U) </li><li> [MultiscalarProcessors](handouts/MultiscalarProcessors.pdf)  (S)  </li><li> lesson slides are on course TEAMs site </li></ul> | [Stage1 Assignment](finalproject/finalprojectstage1.md) due taps |
 | skip | Data-Level Parallelism in Vector, SIMD, GPU Architectures          | <ul><li> 4.1, 4.2, 4.3, (skim 4.4) </li><li> [MorphologyVLIW_MAP1000](handouts/MorphologyVLIW_MAP1000.pdf)  </li></ul> |  |  
 | 22  | Memory Hierarchy Design: Cache Memory             | <ul><li> CPH20 due 0800 </li><li>read 2.1, B.1, B.2  (U) </li><li>[L20_Worksheet](handouts/L20_Worksheet.docx)</li><li>lesson slides are on course TEAMs site  </li></ul>  |  |
 | 23  | Memory Hierarchy Design: Cache Memory             | <ul><li> CPH21 due 0800 </li><li>read 2.1, B.1, B.2  (U) </li><li>[L21_Worksheet](handouts/L21_Worksheet.docx)</li><li>lesson slides are on course TEAMs site  </li></ul>  |    |
