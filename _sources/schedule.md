@@ -36,9 +36,9 @@ This schedule is subject to change as appropriate.
 | 20  | CPX Stage1                              |                    |      |
 | 21  | VLIW & Superscalar, SIMD?   | <ul><li>read 4.3  (U) </li><li> [MultiscalarProcessors](handouts/MultiscalarProcessors.pdf)  (S)  </li><li> lesson slides are on course TEAMs site </li></ul> | [Stage1 Assignment](finalproject/finalprojectstage1.md) due taps |
 | skip | Data-Level Parallelism in Vector, SIMD, GPU Architectures          | <ul><li> 4.1, 4.2, 4.3, (skim 4.4) </li><li> [MorphologyVLIW_MAP1000](handouts/MorphologyVLIW_MAP1000.pdf)  </li></ul> |  |  
-| 22  | Memory Hierarchy Design: Cache Memory             | <ul><li> CPH20 due 0800 </li><li>read 2.1, B.1, B.2  (U) </li><li>[L20_Worksheet](handouts/L20_Worksheet.docx)</li><li>lesson slides are on course TEAMs site  </li></ul>  |  |
-| 23  | Memory Hierarchy Design: Cache Memory             | <ul><li> CPH21 due 0800 </li><li>read 2.1, B.1, B.2  (U) </li><li>[L21_Worksheet](handouts/L21_Worksheet.docx)</li><li>lesson slides are on course TEAMs site  </li></ul>  |    |
-| 24  | Improving Cache Performance                       | <ul><li> CPH22 due 0800 </li><li>read 2.1, B.1, B.2, B.3, B.4  (U) </li><li>lesson slides are on course TEAMs site </li></ul>  | QUIZ TODAY? |
+| 22  | Memory Hierarchy Design: Cache Memory             | <ul><li>read 2.1, B.1, B.2  (U) </li><li>[L20_Worksheet](handouts/L20_Worksheet.docx)</li><li>lesson slides are on course TEAMs site  </li></ul>  | CPH20 due 0800 |
+| 23  | Memory Hierarchy Design: Cache Memory             | <ul><li>read 2.1, B.1, B.2  (U) </li><li>[L21_Worksheet](handouts/L21_Worksheet.docx)</li><li>lesson slides are on course TEAMs site  </li></ul>  |  CPH21 due 0800  |
+| 24  | Improving Cache Performance                       | <ul><li>read 2.1, B.1, B.2, B.3, B.4  (U) </li><li>lesson slides are on course TEAMs site </li></ul>  | <ul><li>CPH22 due 0800</li><li>QUIZ TODAY?</li></ul> |
 | 25  | Improving Cache Performance; Main Memory          | <ul><li> CPH25 due 0800 </li><li>read 2.2, B.3, B.4  (U) </li><li>[L22_Worksheet](handouts/L22_Worksheet.docx) </li><li>lesson slides are on course TEAMs site </li></ul>  | |
 | 26  | Virtual Memory                                    | <ul><li> CPH25 due 0800 </li><li>read 2.4  (U) </li><li>lesson slides are on course TEAMs site </li></ul>     |  | 
 | 27  | CPX Stage2                              | [Stage2 Assignment](finalproject/finalprojectstage2.md) due taps L29    |        |
